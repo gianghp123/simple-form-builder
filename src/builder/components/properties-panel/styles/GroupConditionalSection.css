@@ -1,0 +1,35 @@
+.group-conditional-section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.conditional-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.conditional-label {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.conditional-select,
+.conditional-input {
+    width: 100%;
+    padding: 6px 10px;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    font-size: 14px;
+    box-sizing: border-box;
+    background: white;
+}
+
+.conditional-select:focus,
+.conditional-input:focus {
+    border-color: #4096ff;
+    outline: 0;
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+}

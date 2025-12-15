@@ -1,0 +1,89 @@
+.field-card-container {
+    /* Container for the drag wrapper */
+}
+
+.field-drop-indicator {
+    height: 2px;
+    margin: 8px 0;
+    background-color: #4096ff;
+    transition: opacity 0.2s;
+}
+
+.field-card {
+    position: relative;
+    cursor: move;
+    border: 1px solid #d9d9d9;
+    border-radius: 6px;
+    padding: 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 8px;
+    background: white;
+    transition: all 0.2s;
+}
+
+.field-card.selected {
+    border-color: #4096ff;
+    border-width: 2px;
+    padding: 15px;
+    /* Adjust padding to compensate border width if needed, or keep same */
+}
+
+.drag-handle {
+    margin-top: 4px;
+    cursor: grab;
+    color: #999;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+}
+
+.field-card-content {
+    flex: 1;
+}
+
+.field-card-header {
+    margin-bottom: 8px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.required-asterisk {
+    color: #ff4d4f;
+    margin-right: 4px;
+}
+
+.display-condition-tag {
+    display: inline-block;
+    background: #e6f7ff;
+    border: 1px solid #91caff;
+    color: #0958d9;
+    font-size: 12px;
+    padding: 0 7px;
+    border-radius: 4px;
+    margin-left: 8px;
+}
+
+/* Nested card for groups */
+.group-card {
+    border: 1px solid #f0f0f0;
+    border-radius: 4px;
+    margin-top: 8px;
+}
+
+.group-card-title {
+    padding: 8px 12px;
+    background: #fafafa;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 14px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.group-card-body {
+    padding: 12px;
+}

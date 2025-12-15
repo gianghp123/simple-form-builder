@@ -1,0 +1,172 @@
+/* Basic form item styles */
+.form-item {
+    margin-bottom: 16px;
+}
+
+.form-label {
+    display: block;
+    font-weight: 500;
+    margin-bottom: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+.form-control {
+    width: 100%;
+    padding: 8px 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: all 0.2s;
+}
+
+.form-control:focus {
+    border-color: #4096ff;
+    outline: 0;
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+}
+
+.form-control.error {
+    border-color: #ff4d4f;
+}
+
+.form-error-msg {
+    color: #ff4d4f;
+    font-size: 12px;
+    margin-top: 4px;
+    min-height: 20px;
+}
+
+/* Specific input types */
+.form-textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.form-radio-group,
+.form-checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.form-radio-label,
+.form-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.form-switch {
+    appearance: none;
+    width: 44px;
+    height: 22px;
+    background: rgba(0, 0, 0, 0.25);
+    border-radius: 100px;
+    position: relative;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.form-switch:checked {
+    background: #1677ff;
+}
+
+.form-switch::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 2px;
+    width: 18px;
+    height: 18px;
+    background: white;
+    border-radius: 50%;
+    transition: transform 0.2s;
+}
+
+.form-switch:checked::after {
+    transform: translateX(22px);
+}
+
+/* Dynamic Table Styles */
+.dynamic-table-entry {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-bottom: 16px;
+    background: #fafafa;
+    position: relative;
+}
+
+.entry-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.remove-entry-btn {
+    color: #ff4d4f;
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 4px 8px;
+}
+
+.remove-entry-btn:hover {
+    background: #fff1f0;
+    border-radius: 4px;
+}
+
+.add-entry-btn {
+    width: 100%;
+    padding: 8px;
+    border: 1px dashed #d9d9d9;
+    background: white;
+    color: #666;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.2s;
+}
+
+.add-entry-btn:hover {
+    border-color: #4096ff;
+    color: #4096ff;
+}
+
+/* File Upload */
+.file-upload-container {
+    border: 1px dashed #d9d9d9;
+    padding: 16px;
+    border-radius: 4px;
+    text-align: center;
+    background: #fafafa;
+}
+
+.file-upload-label {
+    display: inline-block;
+    padding: 6px 15px;
+    background: white;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.group-container {
+    border: 1px solid #f0f0f0;
+    border-radius: 8px;
+    padding: 16px;
+    margin-top: 16px;
+}
+
+.group-title {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 16px;
+}

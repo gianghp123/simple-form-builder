@@ -1,0 +1,42 @@
+.form-canvas-card {
+    width: 100%;
+    background: #fff;
+    border-radius: 8px;
+    border: 1px solid #f0f0f0;
+    overflow: hidden;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.03);
+}
+
+.form-canvas-header {
+    padding: 16px 24px;
+    border-bottom: 1px solid #f0f0f0;
+    font-size: 16px;
+    font-weight: 600;
+    color: #000000d9;
+}
+
+.form-canvas-body {
+    padding: 24px;
+}
+
+.form-canvas-empty {
+    padding: 32px 0;
+    text-align: center;
+    color: #00000040;
+}
+
+.empty-icon {
+    font-size: 48px;
+    margin-bottom: 16px;
+    opacity: 0.5;
+}
+
+.empty-text {
+    margin: 0;
+    font-size: 14px;
+}
+
+.canvas-fields {
+    display: flex;
+    flex-direction: column;
+}

@@ -1,0 +1,64 @@
+.options-editor {
+    margin-bottom: 1rem;
+}
+
+.option-row {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    align-items: center;
+}
+
+.option-input {
+    flex: 1;
+    padding: 6px 10px;
+    border: 1px solid #d9d9d9;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.option-input:focus {
+    border-color: #4096ff;
+    outline: 0;
+    box-shadow: 0 0 0 2px rgba(5, 145, 255, 0.1);
+}
+
+.option-remove-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    color: #ff4d4f;
+    font-size: 16px;
+    padding: 4px 8px;
+    border-radius: 4px;
+    transition: background 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.option-remove-btn:hover {
+    background: #fff1f0;
+}
+
+.option-add-btn {
+    width: 100%;
+    padding: 6px 12px;
+    border: 1px dashed #d9d9d9;
+    background: white;
+    color: #000000d9;
+    border-radius: 4px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.option-add-btn:hover {
+    border-color: #4096ff;
+    color: #4096ff;
+}
